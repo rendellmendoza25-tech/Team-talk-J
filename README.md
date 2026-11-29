@@ -1,2 +1,1 @@
-# Team-talk-J
-team talk j
+TeamTalk J is a custom, improved variant built from the open‑source TeamTalk platform. Important clarification: I do NOT own the original TeamTalk source code! I only created and maintain this separate variant named TeamTalk J. Our goal is to add new useful features, improve accessibility especially for screen‑reader users, fix bugs, and build a friendly community space for everyone who loves using this version. All the hard work of the original TeamTalk developers is fully respected and recognized!
